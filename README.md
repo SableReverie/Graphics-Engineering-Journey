@@ -33,6 +33,10 @@ Progress is intentionally unmarked until lessons and projects are implemented.
 
 Milestone projects will be collected in [Projects](./Projects/README.md) as the curriculum develops.
 
+## Developer tools
+
+- [Git guide](./Git/README.md) — a practical reference for Git fundamentals, branching, collaboration, recovery, and advanced commands.
+
 ## References
 
 - [C documentation — cppreference](https://en.cppreference.com/w/c)
